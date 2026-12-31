@@ -1,0 +1,11 @@
+/* Poori screen ki basic setting */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #14171c;
+  color: #e8eaed;
+}

@@ -1,0 +1,16 @@
+# Dependencies (ye GitHub par nahi bhejte, npm install / composer install se wapas aa jati hain)
+node_modules/
+vendor/
+
+# Build output
+dist/
+build/
+
+# Secrets — .env kabhi GitHub par mat bhejna
+.env
+.env.*
+
+# Logs aur system files
+*.log
+.DS_Store
+Thumbs.db
